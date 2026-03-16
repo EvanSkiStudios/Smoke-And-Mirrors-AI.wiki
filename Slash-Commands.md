@@ -1,1 +1,0 @@
-Slash commands are in development
